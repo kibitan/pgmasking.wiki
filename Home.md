@@ -8,6 +8,7 @@ parser related link
 * GopherCon 2018 - How to Write a Parser in Go https://about.sourcegraph.com/blog/go/gophercon-2018-how-to-write-a-parser-in-go
   * GopherCon 2018: Sugu Sougoumarane - How to Write a Parser in Go - YouTube https://www.youtube.com/watch?v=NG0s3-s3whY
 * Code Walkthrough: The Ale Assembler - YouTube https://www.youtube.com/watch?v=ngmPDeRRPos
+ * https://github.com/krasun/gosqlparser
 
 (ruby)
 * Rubyを256倍使うための本 無道編 | 青木 峰郎 |本 | 通販 | Amazon https://www.amazon.co.jp/dp/4756137091
