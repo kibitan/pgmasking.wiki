@@ -1,7 +1,3 @@
-related links
-
-* https://pragprog.com/titles/aapsql/high-performance-postgresql-for-rails/ from https://twitter.com/andatki/status/1704932333868941767
-
 parser related link
 * Handwritten Parsers & Lexers in Go | Gopher Academy Blog https://blog.gopheracademy.com/advent-2014/parsers-lexers/
     * https://github.com/benbjohnson/sql-parser
