@@ -16,3 +16,9 @@ parser related link
 * しまもん | はすみきん | [Ruby Advent Calendar 2021] PicoRubyあるいはRuby言語のコンパイラについて https://shimane.monstar-lab.com/hasumin/how-to-make-picoruby-compiler
   * The Lemon LALR(1) Parser Generator https://sqlite.org/lemon.html
 * Fix SQL N+1 queries with RuboCop - RubyKaigi 2023 https://rubykaigi.org/2023/presentations/sue445.html#day2
+
+
+(postgresql community)
+
+* https://lists.postgresql.org/manage/
+ask in "pgsql-hackers" mailing list is the best way
