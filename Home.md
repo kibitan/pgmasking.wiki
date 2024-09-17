@@ -8,6 +8,7 @@ parser related link
 * Code Walkthrough: The Ale Assembler - YouTube https://www.youtube.com/watch?v=ngmPDeRRPos
  * https://github.com/krasun/gosqlparser
     * https://www.reddit.com/r/golang/comments/r7cd7v/a_simple_sql_parser_in_go/
+ * https://github.com/tree-sitter/tree-sitter
 
 (ruby)
 * Rubyを256倍使うための本 無道編 | 青木 峰郎 |本 | 通販 | Amazon https://www.amazon.co.jp/dp/4756137091
