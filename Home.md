@@ -23,3 +23,7 @@ parser related link
 
 * https://lists.postgresql.org/manage/
 ask in "pgsql-hackers" mailing list is the best way
+
+
+similar project:
+ * https://github.com/asgeirrr/pgantomizer https://github.com/kibitan/pgmasking/issues/7
