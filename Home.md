@@ -1,4 +1,4 @@
-parser related link
+## parser related link
 * Handwritten Parsers & Lexers in Go | Gopher Academy Blog https://blog.gopheracademy.com/advent-2014/parsers-lexers/
     * https://github.com/benbjohnson/sql-parser
 * Lexical Scanning in Go - Rob Pike - YouTube https://www.youtube.com/watch?v=HxaD_trXwRE
@@ -10,7 +10,7 @@ parser related link
     * https://www.reddit.com/r/golang/comments/r7cd7v/a_simple_sql_parser_in_go/
  * https://github.com/tree-sitter/tree-sitter
 
-(ruby)
+## (ruby)
 * Rubyを256倍使うための本 無道編 | 青木 峰郎 |本 | 通販 | Amazon https://www.amazon.co.jp/dp/4756137091
 * The future vision of Ruby Parser - RubyKaigi 2023 https://rubykaigi.org/2023/presentations/spikeolaf.html
 * Yet Another Ruby Parser - RubyKaigi 2023 https://rubykaigi.org/2023/presentations/kddnewton.html
@@ -19,11 +19,11 @@ parser related link
 * Fix SQL N+1 queries with RuboCop - RubyKaigi 2023 https://rubykaigi.org/2023/presentations/sue445.html#day2
 
 
-(postgresql community)
+## (postgresql community)
 
 * https://lists.postgresql.org/manage/
 ask in "pgsql-hackers" mailing list is the best way
 
 
-similar project:
- * https://github.com/asgeirrr/pgantomizer https://github.com/kibitan/pgmasking/issues/7
+## similar project:
+ * https://github.com/asgeirrr/pgantomizer by https://github.com/kibitan/pgmasking/issues/7
